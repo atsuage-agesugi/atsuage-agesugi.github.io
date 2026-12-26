@@ -1,0 +1,2 @@
+# hakusen photo frame v1: number,left,down,width,height (mm)
+1,0,0,508,356
